@@ -1,0 +1,6 @@
+{
+  "name": "DFC Catering & Cloud Kitchen",
+  "description": "A modern premium WhatsApp-first cloud kitchen ordering platform inspired by RezoTap for DFC Catering & Cloud Kitchen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
